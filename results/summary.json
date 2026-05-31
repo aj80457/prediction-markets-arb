@@ -1,0 +1,61 @@
+{
+  "n_resolved_markets": 250,
+  "calibration": {
+    "brier": 0.014228539000000002,
+    "reliability": 0.014146916403409093,
+    "resolution": 0.09,
+    "uncertainty": 0.09000000000000001,
+    "binned_brier": 0.014146916403409107,
+    "binning_residual": 8.162259659089469e-05,
+    "lsbias_intercept": 0.0030704621646242005,
+    "lsbias_intercept_se": 0.00792402080885247,
+    "lsbias_intercept_t": 0.3874878977089479,
+    "lsbias_intercept_p": 0.6983950427524444,
+    "lsbias_slope": 0.06527681981949433,
+    "lsbias_slope_se": 0.028862838197796437,
+    "lsbias_slope_t": 2.2616216524568244,
+    "lsbias_slope_p": 0.02372078906828512,
+    "lsbias_n": 250
+  },
+  "cross_platform_pairs": [
+    {
+      "label": "FOMC Apr 2026: no change",
+      "poly_market_slug": "will-there-be-no-change-in-fed-interest-rates-after-the-april-2026-meeting",
+      "kalshi_ticker": "KXFEDDECISION-26APR-H0",
+      "mean_basis": -0.01144957983193277,
+      "abs_mean_basis": 0.022542016806722697,
+      "max_abs_basis": 0.07999999999999996,
+      "n_obs": 119
+    },
+    {
+      "label": "FOMC Apr 2026: 25 bp cut",
+      "poly_market_slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-april-2026-meeting",
+      "kalshi_ticker": "KXFEDDECISION-26APR-C25",
+      "mean_basis": -0.021780487804878047,
+      "abs_mean_basis": 0.029422764227642274,
+      "max_abs_basis": 0.15,
+      "n_obs": 123
+    },
+    {
+      "label": "FOMC Apr 2026: 50+ bp cut",
+      "poly_market_slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2026-meeting",
+      "kalshi_ticker": "KXFEDDECISION-26APR-C26",
+      "mean_basis": -0.013044117647058826,
+      "abs_mean_basis": 0.015683823529411764,
+      "max_abs_basis": 0.0765,
+      "n_obs": 136
+    }
+  ],
+  "costs": {
+    "round_trip_cost_dollars": 0.0205,
+    "break_even_basis": 0.0205,
+    "components": {
+      "poly_half_spread_dollars": 0.005,
+      "kalshi_half_spread_dollars": 0.005,
+      "poly_taker_fee_dollars": 0.0,
+      "kalshi_taker_fee_dollars": 0.01,
+      "poly_gas_dollars": 0.05,
+      "settlement_carry_dollars": 0.0
+    }
+  }
+}
